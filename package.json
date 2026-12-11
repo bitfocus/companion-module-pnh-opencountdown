@@ -1,6 +1,6 @@
 {
 	"name": "pnh-opencountdown",
-	"version": "2.0.2",
+	"version": "2.0.3",
 	"repository": {
 		"type": "git",
 		"url": "git+github.com/bitfocus/companion-module-pnh-opencountdown.git"
@@ -11,10 +11,10 @@
 	},
 	"license": "MIT",
 	"dependencies": {
-		"@companion-module/base": "~1.0.0",
+		"@companion-module/base": "~1.15.1",
 		"bent": "^7.3.12"
 	},
 	"devDependencies": {
-		"@companion-module/tools": "^0.5.1"
+		"@companion-module/tools": "^2.9.0"
 	}
 }
